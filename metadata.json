@@ -1,0 +1,8 @@
+{
+  "name": "Hobby-hub",
+  "description": "A modern, intelligent chat application connecting hobbyists. Features AI-powered content moderation, hobby-specific groups, and a simulated real-time chat experience enhanced by Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
